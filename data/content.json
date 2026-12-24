@@ -1,0 +1,72 @@
+{
+  "profile": {
+    "name": "Your Name",
+    "headline": "Software Engineer",
+    "bio": "PLACEHOLDER: A short paragraph about who you are, what you build, and what you're looking for.",
+    "location": "City, State",
+    "email": "you@example.com",
+    "resume": "assets/resume.pdf",
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/your-username" },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/your-handle" }
+    ]
+  },
+  "experience": [
+    {
+      "company": "Example Corp",
+      "role": "Software Engineering Intern",
+      "location": "Remote",
+      "start": "2025-06",
+      "end": "2025-08",
+      "url": "https://example.com",
+      "highlights": [
+        "PLACEHOLDER: Built X that improved Y by Z%.",
+        "PLACEHOLDER: Shipped feature A used by N users."
+      ],
+      "tech": ["TypeScript", "React", "PostgreSQL"]
+    },
+    {
+      "company": "University Lab",
+      "role": "Undergraduate Research Assistant",
+      "location": "City, State",
+      "start": "2025-09",
+      "end": null,
+      "highlights": ["PLACEHOLDER: Describe your research contribution."],
+      "tech": ["Python", "PyTorch"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Project One",
+      "description": "PLACEHOLDER: One or two sentences on what it does and why it's interesting.",
+      "tech": ["Go", "Docker"],
+      "repo": "https://github.com/your-username/project-one",
+      "demo": "",
+      "featured": true,
+      "date": "2025-03"
+    },
+    {
+      "name": "Project Two",
+      "description": "PLACEHOLDER: Another project description.",
+      "tech": ["JavaScript"],
+      "repo": "https://github.com/your-username/project-two",
+      "demo": "https://example.com",
+      "featured": false,
+      "date": "2024-11"
+    }
+  ],
+  "skills": [
+    { "category": "Languages", "items": ["Python", "Java", "TypeScript", "C++", "SQL"] },
+    { "category": "Frameworks", "items": ["React", "Node.js", "Flask"] },
+    { "category": "Tools", "items": ["Git", "Docker", "Linux", "AWS"] }
+  ],
+  "education": [
+    {
+      "school": "Example University",
+      "degree": "B.S. Computer Science",
+      "start": "2023-09",
+      "end": "2027-05",
+      "details": ["GPA: X.XX", "Relevant coursework: Data Structures, Algorithms, Operating Systems"]
+    }
+  ]
+}
