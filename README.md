@@ -23,12 +23,12 @@ Edit `data/content.json`, then commit and push. The site loads the file fresh on
 | `profile` | `name`, `headline`, `tagline` (hero line after "Hi, I'm …,"), `status` (optional line above your roles, links to your email), `bio`, `location`, `email`, `resume` (path or URL), `links: [{label, url}]` |
 | `intros` | `projects`, `experience`: a sentence shown above each list |
 | `experience[]` | `company`, `role`, `location`, `start` (`"YYYY-MM"`), `end` (`"YYYY-MM"` or `null` for "Present"), `url`, `highlights[]`, `tech[]` |
-| `projects[]` | `name`, `description`, `tech[]`, `repo`, `demo`, `featured` (shown first), `date` (`"YYYY-MM"`) |
+| `projects[]` | `name`, `description`, `tech[]`, `repo`, `demo`, `date` (`"YYYY-MM"`) |
 | `skills[]` | `category`, `items[]` |
 | `education[]` | `school`, `degree`, `start`, `end`, `details[]` |
 
 - Every field is optional. A section whose array is empty is hidden, along with its nav link.
-- Experience and education are sorted newest first, and current roles come first. Projects are sorted with featured ones first, then by date.
+- Experience and projects appear in the order they are listed in the file. Education is sorted newest first.
 - If the JSON is invalid, the page shows an error message that names the problem.
 
 ## Run locally

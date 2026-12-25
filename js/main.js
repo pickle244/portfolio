@@ -164,7 +164,7 @@ function renderIntros(intros = {}) {
 }
 
 function renderExperience(jobs = []) {
-  const nodes = [...jobs].sort(newestFirst).map((job) => indexRow({
+  const nodes = jobs.map((job) => indexRow({
     title: job.role || job.company,
     category: job.role ? job.company : '',
     meta: yearRange(job.start, job.end),
@@ -179,9 +179,7 @@ function renderExperience(jobs = []) {
 }
 
 function renderProjects(projects = []) {
-  const sorted = [...projects].sort((a, b) =>
-    (Number(!!b.featured) - Number(!!a.featured)) || String(b.date || '').localeCompare(String(a.date || '')));
-  const nodes = sorted.map((proj) => {
+  const nodes = projects.map((proj) => {
     const links = [];
     if (proj.repo) links.push(link('Source', proj.repo));
     if (proj.demo) links.push(link('Live demo', proj.demo));
