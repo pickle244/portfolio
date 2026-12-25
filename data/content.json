@@ -2,6 +2,8 @@
   "profile": {
     "name": "Jeffrey Li",
     "headline": "Computer Science @ Tufts University",
+    "tagline": "a CS student at Tufts",
+    "status": "",
     "bio": "I'm a Computer Science student at Tufts University (B.S., May 2027) working across machine learning and full-stack web development. I've built sales-prediction models and deployed tools on Google Kubernetes Engine at Acclaro Medical, I'm developing differentiable classifier-evaluation metrics as a research assistant in the Hughes Lab, and I build web apps for community organizations with Next.js and PostgreSQL.",
     "location": "",
     "email": "jli48.cs@gmail.com",
@@ -10,6 +12,10 @@
       { "label": "GitHub", "url": "https://github.com/pickle244" },
       { "label": "LinkedIn", "url": "https://www.linkedin.com/in/jeffrey-li-99b66a291" }
     ]
+  },
+  "intros": {
+    "projects": "Models that make calls under pressure, and the web apps people use to act on them.",
+    "experience": "Research on how we grade classifiers, teaching algorithms, and a model that sets a sales team’s priorities each day."
   },
   "experience": [
     {

@@ -7,7 +7,9 @@ Every piece of content lives in [`data/content.json`](data/content.json). Edit t
 
 ```
 index.html          page skeleton (sections are filled in by JS)
+css/style.css       paper-and-ink styles; colors and type scale are CSS variables at the top
 js/main.js          loads content.json and renders each section
+js/plot.js          the hero's simulated win-probability plot
 data/content.json   ← all your content
 assets/             put resume.pdf (and any images) here
 ```
@@ -18,7 +20,8 @@ Edit `data/content.json`, then commit and push. The site loads the file fresh on
 
 | Key | Fields |
 | --- | --- |
-| `profile` | `name`, `headline`, `bio`, `location`, `email`, `resume` (path or URL), `links: [{label, url}]` |
+| `profile` | `name`, `headline`, `tagline` (hero line after "Hi, I'm …,"), `status` (optional line above your roles, links to your email), `bio`, `location`, `email`, `resume` (path or URL), `links: [{label, url}]` |
+| `intros` | `projects`, `experience`: a sentence shown above each list |
 | `experience[]` | `company`, `role`, `location`, `start` (`"YYYY-MM"`), `end` (`"YYYY-MM"` or `null` for "Present"), `url`, `highlights[]`, `tech[]` |
 | `projects[]` | `name`, `description`, `tech[]`, `repo`, `demo`, `featured` (shown first), `date` (`"YYYY-MM"`) |
 | `skills[]` | `category`, `items[]` |
