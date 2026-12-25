@@ -19,30 +19,6 @@
   },
   "experience": [
     {
-      "company": "Hughes Lab",
-      "role": "Research Assistant",
-      "location": "",
-      "start": "2026-06",
-      "end": null,
-      "highlights": [
-        "Developing Partial Volume Over ROC Surface (PVOROS), a novel classifier-evaluation metric that accounts for asymmetric misclassification costs, precision requirements, and capacity constraints in hospital ICU wards.",
-        "Built a JAX-based differentiable implementation of PVOROS using a sigmoid-smoothed confusion matrix to avoid zero/undefined gradients, then verified differentiability via gradient descent on 768D BUSI dataset embeddings.",
-        "Drafting submission to TMLR."
-      ],
-      "tech": ["Python", "JAX"]
-    },
-    {
-      "company": "Tufts University",
-      "role": "Algorithms Teaching Assistant",
-      "location": "",
-      "start": "2025-09",
-      "end": "2026-12",
-      "highlights": [
-        "Teach sorting algorithms, recursion, dynamic programming, and graph theory to a 25–30 student recitation, guiding discussion and problem-solving strategies."
-      ],
-      "tech": []
-    },
-    {
       "company": "Acclaro Medical",
       "role": "Data Analysis Intern",
       "location": "Smithfield, RI",
@@ -56,6 +32,19 @@
       "tech": ["Python", "XGBoost", "Playwright", "Google Places API", "Gemini API", "Google Kubernetes Engine"]
     },
     {
+      "company": "Hughes Lab",
+      "role": "Research Assistant",
+      "location": "",
+      "start": "2026-06",
+      "end": null,
+      "highlights": [
+        "Developing Partial Volume Over ROC Surface (PVOROS), a novel classifier-evaluation metric that accounts for asymmetric misclassification costs, precision requirements, and capacity constraints in hospital ICU wards.",
+        "Built a JAX-based differentiable implementation of PVOROS using a sigmoid-smoothed confusion matrix to avoid zero/undefined gradients, then verified differentiability via gradient descent on 768D BUSI dataset embeddings.",
+        "Drafting submission to TMLR."
+      ],
+      "tech": ["Python", "JAX"]
+    },
+    {
       "company": "Tufts JumboCode",
       "role": "Full Stack Developer",
       "location": "",
@@ -66,18 +55,20 @@
         "Built responsive auth, borrow-workflow, and admin pages (Next.js/Tailwind) and REST API endpoints for user management and dish borrows (Next.js, Prisma, PostgreSQL); coordinated version control across the team using Git/GitHub."
       ],
       "tech": ["Next.js", "Tailwind CSS", "Prisma", "PostgreSQL", "Git"]
+    },
+    {
+      "company": "Tufts University",
+      "role": "Algorithms Teaching Assistant",
+      "location": "",
+      "start": "2025-09",
+      "end": "2026-12",
+      "highlights": [
+        "Teach sorting algorithms, recursion, dynamic programming, and graph theory to a 25–30 student recitation, guiding discussion and problem-solving strategies."
+      ],
+      "tech": []
     }
   ],
   "projects": [
-    {
-      "name": "NBA Live Game Predictor",
-      "description": "A logistic regression model trained on 622K NBA play-by-play events that predicts live game outcomes with 0.902 AUROC on held-out games, using features like score differential, possession context, foul/timeout counts, time remaining, and team Elo ratings. Served via a FastAPI backend and Next.js dashboard, with CI/CD through Vercel and Render.",
-      "tech": ["Python", "Scikit-Learn", "SQLAlchemy", "PostgreSQL", "FastAPI", "Next.js"],
-      "repo": "",
-      "demo": "https://nba-live-odds-rho.vercel.app/",
-      "featured": true,
-      "date": "2026-05"
-    },
     {
       "name": "Wellesley Chinese Language School Website",
       "description": "A web app that has handled $10,000+ in course registration for 200+ families and consolidated records for school administrators. Includes auth pages, an enrollment workflow, and three role-based dashboards, backed by auth, enrollment, and admin management endpoints with PayPal payments.",
@@ -86,6 +77,15 @@
       "demo": "https://wellesleychineseschool.org/",
       "featured": true,
       "date": "2025-07"
+    },
+    {
+      "name": "NBA Live Game Predictor",
+      "description": "A logistic regression model trained on 622K NBA play-by-play events that predicts live game outcomes with 0.902 AUROC on held-out games, using features like score differential, possession context, foul/timeout counts, time remaining, and team Elo ratings. Served via a FastAPI backend and Next.js dashboard, with CI/CD through Vercel and Render.",
+      "tech": ["Python", "Scikit-Learn", "SQLAlchemy", "PostgreSQL", "FastAPI", "Next.js"],
+      "repo": "",
+      "demo": "https://nba-live-odds-rho.vercel.app/",
+      "featured": true,
+      "date": "2026-05"
     }
   ],
   "skills": [
